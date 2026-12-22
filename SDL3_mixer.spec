@@ -6,7 +6,7 @@
 Summary:	Simple DirectMedia Layer 3 - mixer
 Name:		SDL3_mixer
 Version:	3.2.6
-Release:	1
+Release:	2
 License:	Zlib
 Group:	System/Libraries
 Url:	https://github.com/libsdl-org/SDL_mixer
